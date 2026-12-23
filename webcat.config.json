@@ -1,9 +1,11 @@
 {
-    "app": "https://github.com/freedomofpress/webcat-demo-manifest-error",
-    "version": "0.1",
-    "wasm": [],
-    "default_csp": "default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self'; font-src 'self'; worker-src 'self'; connect-src 'self';",
-    "extra_csp": {},
-    "default_index": "index.html",
-    "default_fallback": "/index.html"
+  "version": "v0.1.0",
+  "origin": "https://integrity-error.demo.webcat.tech",
+  "source": "https://github.com/freedomofpress/webcat-demo-integrity-error",
+  "artifact": "https://github.com/freedomofpress/webcat-demo-integrity-error/releases/download/${version}/site-${version}.tar.gz",
+  "directory": "dist",
+  "default_csp": "default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self'; font-src 'self'; worker-src 'self'; connect-src 'self';",
+  "default_index": "index.html",
+  "fallbacks": ["/index.html"],
+  "extra_csp": {}
 }
